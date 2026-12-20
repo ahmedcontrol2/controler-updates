@@ -1,5 +1,7 @@
 {
-  "build": 135,
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-135-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-135-receiver_app/receiver_app.apk.sha256"
+ "build": 136,
+ "version": "2.0.0",
+ "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-136-receiver_app/app-release.apk",
+ "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-136-receiver_app/receiver_app.apk.sha256",
+ "patches": []
 }
