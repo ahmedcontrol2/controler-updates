@@ -1,5 +1,6 @@
 {
-  "build": 137,
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-137-controller_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-137-controller_app/controller_app.apk.sha256"
+  "build": 138,
+  "version": "2.0.0",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-138-controller_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-138-controller_app/controller_app.apk.sha256"
 }
