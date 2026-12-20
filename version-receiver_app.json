@@ -1,22 +1,22 @@
 {
- "build": 143,
+ "build": 144,
  "version": "2.0.0",
- "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-143-receiver_app/app-release.apk",
- "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-143-receiver_app/receiver_app.apk.sha256",
+ "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-144-receiver_app/app-release.apk",
+ "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-144-receiver_app/receiver_app.apk.sha256",
  "patches": [
   {
-   "from": 142,
-   "to": 143,
-   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-143-receiver_app/patch-142-to-143.bin",
-   "sha256": "c46660d7c95101ba564cf9a703084168062ef9fc9e67c17ca8dfa1b820474739",
-   "size": 583015
+   "from": 143,
+   "to": 144,
+   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-144-receiver_app/patch-143-to-144.bin",
+   "sha256": "6737ee42000a78fb885970df1f5886b2eb458f430690dbf17ee42457cc7cb8a3",
+   "size": 78107
   },
   {
-   "from": 141,
-   "to": 143,
-   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-143-receiver_app/patch-141-to-143.bin",
-   "sha256": "4d878736933a787ad8336dd6f98aafb61eb6522033585e71ec2d4463ded213b4",
-   "size": 580807
+   "from": 142,
+   "to": 144,
+   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-144-receiver_app/patch-142-to-144.bin",
+   "sha256": "f53ea472d0d9a5f9dab867a9e3525719c00ebc6b6d9ff4c4502da4a7e9d0ee80",
+   "size": 591914
   }
  ]
 }
