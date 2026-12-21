@@ -1,9 +1,16 @@
 {
-  "build": 156,
+  "build": 157,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-156-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-156-receiver_app/receiver_app.apk.sha256",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-157-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-157-receiver_app/receiver_app.apk.sha256",
   "patches": [
+    {
+      "from": 156,
+      "to": 157,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-157-receiver_app/patch-156-to-157.bin",
+      "sha256": "b793c9b7315052f4e42c340063abe3ce9175235da8f95ff7f53d48fd32b202d8",
+      "size": 3442749
+    },
     {
       "from": 155,
       "to": 156,
