@@ -1,29 +1,36 @@
 {
- "build": 146,
- "version": "2.0.0",
- "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-146-receiver_app/app-release.apk",
- "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-146-receiver_app/receiver_app.apk.sha256",
- "patches": [
-  {
-   "from": 145,
-   "to": 146,
-   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-146-receiver_app/patch-145-to-146.bin",
-   "sha256": "96a4e6463e03374f38888311f34261df11b0f79565cf835a7af0aed6571033c2",
-   "size": 2483927
-  },
-  {
-   "from": 144,
-   "to": 145,
-   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-145-receiver_app/patch-144-to-145.bin",
-   "sha256": "6b0649babb3837591909f08448a1c73e223bff16dda2942079bce4e3f881d38d",
-   "size": 981324
-  },
-  {
-   "from": 143,
-   "to": 145,
-   "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-145-receiver_app/patch-143-to-145.bin",
-   "sha256": "7929bd3147d33ca001516602ca7668b90fb66619def91936573ebb3361724767",
-   "size": 984129
-  }
- ]
+  "build": 147,
+  "version": "2.0.0",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-147-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-147-receiver_app/receiver_app.apk.sha256",
+  "patches": [
+    {
+      "from": 146,
+      "to": 147,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-147-receiver_app/patch-146-to-147.bin",
+      "sha256": "bc666d87d98f5056a90091657d1de03103a1356e12ee1c8b13924f2c5d96bbc1",
+      "size": 3280123
+    },
+    {
+      "from": 145,
+      "to": 146,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-146-receiver_app/patch-145-to-146.bin",
+      "sha256": "96a4e6463e03374f38888311f34261df11b0f79565cf835a7af0aed6571033c2",
+      "size": 2483927
+    },
+    {
+      "from": 144,
+      "to": 145,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-145-receiver_app/patch-144-to-145.bin",
+      "sha256": "6b0649babb3837591909f08448a1c73e223bff16dda2942079bce4e3f881d38d",
+      "size": 981324
+    },
+    {
+      "from": 143,
+      "to": 145,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-145-receiver_app/patch-143-to-145.bin",
+      "sha256": "7929bd3147d33ca001516602ca7668b90fb66619def91936573ebb3361724767",
+      "size": 984129
+    }
+  ]
 }
