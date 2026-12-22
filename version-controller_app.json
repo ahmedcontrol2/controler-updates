@@ -5,6 +5,13 @@
   "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-148-controller_app/controller_app.apk.sha256",
   "patches": [
     {
+      "from": 146,
+      "to": 148,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-148-controller_app/patch-146-to-148.bin",
+      "sha256": "d7cba532d36ee814dbc80a10f606834031f27319e812512119d3cf55fa94632c",
+      "size": 428189
+    },
+    {
       "from": 147,
       "to": 148,
       "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-148-controller_app/patch-147-to-148.bin",
