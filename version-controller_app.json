@@ -12,25 +12,18 @@
       "size": 817043
     },
     {
-      "from": 146,
-      "to": 148,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-148-controller_app/patch-146-to-148.bin",
-      "sha256": "d7cba532d36ee814dbc80a10f606834031f27319e812512119d3cf55fa94632c",
-      "size": 428189
-    },
-    {
       "from": 147,
-      "to": 148,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-148-controller_app/patch-147-to-148.bin",
-      "sha256": "73084df48109a3e071ccf47121ffa6070d19b4ac9e38e4361e1dba392e95c5b8",
-      "size": 410366
+      "to": 149,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-149-controller_app/patch-147-to-149.bin",
+      "sha256": "e606c486ab006260a24975020c523fe37b6d9ac3c49a69cb1544fcbc2dfb953c",
+      "size": 816043
     },
     {
       "from": 146,
-      "to": 147,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-147-controller_app/patch-146-to-147.bin",
-      "sha256": "c081cf927802850db784ab746c6267842ffd75d5f3f13ae820b41bd7ada4fb25",
-      "size": 81442
+      "to": 149,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-149-controller_app/patch-146-to-149.bin",
+      "sha256": "1a5fb02782f74991b1b61b23fab17445270eec15922d1054ecb8dc399be98b69",
+      "size": 823613
     },
     {
       "from": 145,
