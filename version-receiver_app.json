@@ -33,13 +33,6 @@
       "size": 3776687
     },
     {
-      "from": 161,
-      "to": 165,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/patch-161-to-165.bin",
-      "sha256": "0d8551c9a0da7479b555c9e18cc60cc3bf45d4023a82c1deddf0908f31c7c241",
-      "size": 3781579
-    },
-    {
       "from": 149,
       "to": 150,
       "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-150-receiver_app/patch-149-to-150.bin",
