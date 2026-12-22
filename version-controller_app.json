@@ -1,43 +1,50 @@
 {
-  "build": 151,
+  "build": 152,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/controller_app.apk.sha256",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/controller_app.apk.sha256",
   "patches": [
     {
+      "from": 151,
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-151-to-152.bin",
+      "sha256": "1329bab0aa7685a5675a2f01d7abb6dc80624e45aa0a0b08d3c4883d563dd6be",
+      "size": 216602
+    },
+    {
       "from": 150,
-      "to": 151,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/patch-150-to-151.bin",
-      "sha256": "fff06845c00590ce16b6f388dc557d9afdbeecfb90ec1a4467e57f53b907ad3f",
-      "size": 360864
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-150-to-152.bin",
+      "sha256": "7bb7f86bd01f83e71776aaa57774f79016bd941b5e9588bde2bfea8078404df6",
+      "size": 364140
     },
     {
       "from": 149,
-      "to": 151,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/patch-149-to-151.bin",
-      "sha256": "dee68d0499cef3933476585b8c4140729f49bdefe68c6a436a293d7020da9fad",
-      "size": 361992
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-149-to-152.bin",
+      "sha256": "e13827a4331bfdf5bcfe32b0a3507bbb97f48fb85d3c5ee516212263b0819c6b",
+      "size": 363384
     },
     {
       "from": 148,
-      "to": 151,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/patch-148-to-151.bin",
-      "sha256": "7602dd4f746e3c75a68d836555d352f7d5b05c2f6a06f916f4f935d11bb28617",
-      "size": 813624
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-148-to-152.bin",
+      "sha256": "e9ede7f9ff6a20a926087caebba9697a951799b0646e36299d93629443cd6b73",
+      "size": 821468
     },
     {
       "from": 147,
-      "to": 151,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/patch-147-to-151.bin",
-      "sha256": "61ec67654f7367064bdd8249faf3b75f879ab2f23f66c9677e924b759f678a30",
-      "size": 830670
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-147-to-152.bin",
+      "sha256": "1b95221cc7bd7c48e8bb4cf9bb96b4a3b0bf703eba8f818e1b24e6be27c23943",
+      "size": 826686
     },
     {
       "from": 146,
-      "to": 151,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-151-controller_app/patch-146-to-151.bin",
-      "sha256": "acfad4150810acfd7e450566560cf51007716594345a3685fecb1ca6655cc5b8",
-      "size": 841207
+      "to": 152,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-146-to-152.bin",
+      "sha256": "7a0bc3e0a3036c606e75b998a675f3696b99a1094832fa9189a22ff9fb51ec53",
+      "size": 837744
     },
     {
       "from": 145,
