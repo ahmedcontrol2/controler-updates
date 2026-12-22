@@ -1,29 +1,36 @@
 {
-  "build": 174,
+  "build": 175,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-174-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-174-receiver_app/receiver_app.apk.sha256",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/receiver_app.apk.sha256",
   "patches": [
     {
+      "from": 174,
+      "to": 175,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/patch-174-to-175.bin",
+      "sha256": "95dcb6f84cbee568b5321fb0f2bf33e4215e4613c4b6f6bc727e190b4b9ba226",
+      "size": 836016
+    },
+    {
       "from": 173,
-      "to": 174,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-174-receiver_app/patch-173-to-174.bin",
-      "sha256": "04bd79579d16747122ac6964f993a7d16825ecebec9a67ef7dd7b6b0c23f3738",
-      "size": 408850
+      "to": 175,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/patch-173-to-175.bin",
+      "sha256": "7ecd2d77b99587d824a61fcc655dbfec7d7b58d5e86c0b7cb6fec4533919153c",
+      "size": 845854
     },
     {
       "from": 172,
-      "to": 174,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-174-receiver_app/patch-172-to-174.bin",
-      "sha256": "a94e07944f514da173eacdbab3571c3b1688af6b57bfb7efcfc535112ae4032b",
-      "size": 666843
+      "to": 175,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/patch-172-to-175.bin",
+      "sha256": "3186cd1bf9ea4d0d9fb4690de2696f00e4dacfea08ea0cb0542e96727a2971c0",
+      "size": 852811
     },
     {
       "from": 171,
-      "to": 174,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-174-receiver_app/patch-171-to-174.bin",
-      "sha256": "8a4a1d2470ee91a83026799a60f51c02f03bf219f1205fd4c40e9890065c5c46",
-      "size": 714956
+      "to": 175,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-175-receiver_app/patch-171-to-175.bin",
+      "sha256": "18f75fd2a6587c333b1ba2572980e25d7e347e839031bea0a52073184814106d",
+      "size": 832362
     },
     {
       "from": 170,
