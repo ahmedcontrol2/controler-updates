@@ -40,27 +40,6 @@
       "size": 819755
     },
     {
-      "from": 147,
-      "to": 152,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-147-to-152.bin",
-      "sha256": "1b95221cc7bd7c48e8bb4cf9bb96b4a3b0bf703eba8f818e1b24e6be27c23943",
-      "size": 826686
-    },
-    {
-      "from": 146,
-      "to": 152,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-152-controller_app/patch-146-to-152.bin",
-      "sha256": "7a0bc3e0a3036c606e75b998a675f3696b99a1094832fa9189a22ff9fb51ec53",
-      "size": 837744
-    },
-    {
-      "from": 145,
-      "to": 146,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-146-controller_app/patch-145-to-146.bin",
-      "sha256": "762b1280d3347292d412cfd696d3441eb06dad66fefe5478a7279280ef2bc339",
-      "size": 4032626
-    },
-    {
       "from": 144,
       "to": 145,
       "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-145-controller_app/patch-144-to-145.bin",
