@@ -1,29 +1,36 @@
 {
-  "build": 165,
+  "build": 166,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/receiver_app.apk.sha256",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/receiver_app.apk.sha256",
   "patches": [
     {
+      "from": 165,
+      "to": 166,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/patch-165-to-166.bin",
+      "sha256": "d21fade5723c69441869954c2e38e0b42c52e953a4108a944a015ee91dab28a5",
+      "size": 3386891
+    },
+    {
       "from": 164,
-      "to": 165,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/patch-164-to-165.bin",
-      "sha256": "b2266c82f36dd687f436a7fd7a813e89b3efe6bb12ca117882b4fa095181782e",
-      "size": 302233
+      "to": 166,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/patch-164-to-166.bin",
+      "sha256": "013306293e5f9f6e924580ff99b39aa349e867a8e4133ff4b6aafc05323a1f87",
+      "size": 3486208
     },
     {
       "from": 163,
-      "to": 165,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/patch-163-to-165.bin",
-      "sha256": "5e9f56e8c5aa8a70da502565dd2f6fe4721007217a24c8e1bf0bbd988933064f",
-      "size": 3607041
+      "to": 166,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/patch-163-to-166.bin",
+      "sha256": "4784a7262e484f81360e1c0675e1dd5fe74a98370c9a5e4880ea64c53269a405",
+      "size": 3473746
     },
     {
       "from": 162,
-      "to": 165,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-165-receiver_app/patch-162-to-165.bin",
-      "sha256": "e4000c7c5a1fc2c12811cdc3579cbef5ffb636ef92f005cc17425538ff78d7d1",
-      "size": 3769006
+      "to": 166,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-166-receiver_app/patch-162-to-166.bin",
+      "sha256": "4a018d8b093709c2c270ef96d2ec04fef9e0a2f57abfe2fbaf1b5ea4998dfffa",
+      "size": 3776687
     },
     {
       "from": 161,
