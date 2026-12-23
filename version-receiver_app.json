@@ -1,15 +1,22 @@
 {
-  "build": 177,
+  "build": 178,
   "version": "2.0.0",
-  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-177-receiver_app/app-release.apk",
-  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-177-receiver_app/receiver_app.apk.sha256",
+  "apk": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-178-receiver_app/app-release.apk",
+  "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-178-receiver_app/receiver_app.apk.sha256",
   "patches": [
     {
+      "from": 177,
+      "to": 178,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-178-receiver_app/patch-177-to-178.bin",
+      "sha256": "3fd0d5cf7f2b4ebc462ea4d73a42ede98326c731eddcf711d85aa52478d1653c",
+      "size": 548191
+    },
+    {
       "from": 176,
-      "to": 177,
-      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-177-receiver_app/patch-176-to-177.bin",
-      "sha256": "9113bde4cbe62474f69a76ab9f74ca964cea14faaf7b1812ce5371e505149d5e",
-      "size": 105220
+      "to": 178,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-178-receiver_app/patch-176-to-178.bin",
+      "sha256": "e30e9dfda3971b9e933fcf6db9bdd076aeee45cb95471484156d8ba701e16e3e",
+      "size": 553425
     },
     {
       "from": 175,
