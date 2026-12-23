@@ -5,6 +5,13 @@
   "sha256": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-182-receiver_app/receiver_app.apk.sha256",
   "patches": [
     {
+      "from": 179,
+      "to": 182,
+      "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-182-receiver_app/patch-179-to-182.bin",
+      "sha256": "b6c59860fe0f27f017e9b1348ff40be8378923de584190ba838b918da763ebfb",
+      "size": 3509792
+    },
+    {
       "from": 181,
       "to": 182,
       "url": "https://github.com/ahmedcontrol2/controler-updates/releases/download/build-182-receiver_app/patch-181-to-182.bin",
